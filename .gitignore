@@ -1,0 +1,21 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+sysinfo.txt
+MemoryCaptures/
+*.apk
+*.aab
+*.unitypackage
+
+# IDE / User files
+UserSettings/
+.vscode/
+*.csproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
